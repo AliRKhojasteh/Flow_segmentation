@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+type: software
+title: "Flow_segmentation: Segment Anything in Flow Experiments"
+authors:
+  - family-names: Khojasteh
+    given-names: Ali Rahimi
+  - family-names: van de Water
+    given-names: Willem
+  - family-names: Westerweel
+    given-names: Jerry
+license: Apache-2.0
+repository-code: "https://github.com/AliRKhojasteh/Flow_segmentation"
+preferred-citation:
+  type: article
+  title: "Practical object and flow structure segmentation using artificial intelligence"
+  authors:
+    - family-names: Khojasteh
+      given-names: Ali Rahimi
+    - family-names: van de Water
+      given-names: Willem
+    - family-names: Westerweel
+      given-names: Jerry
+  journal: "Experiments in Fluids"
+  year: 2024
+  volume: 65
+  start: 119
+  doi: "10.1007/s00348-024-03852-7"

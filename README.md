@@ -2,6 +2,8 @@
 
 This is the official repository for "Segment Anything in Flow Experiments".
 
+Paper: [Practical object and flow structure segmentation using artificial intelligence](https://doi.org/10.1007/s00348-024-03852-7), *Experiments in Fluids* (2024), DOI: [10.1007/s00348-024-03852-7](https://doi.org/10.1007/s00348-024-03852-7)
+
 ## News
 
 - 2026.04.24: Dynamic version released -- one-click mask propagation across time-resolved PIV / PTV sequences.
@@ -53,12 +55,17 @@ This project makes use of the following repositories:
 
 ## Citation
 
+If you use this work, please cite the paper below. Citation metadata is also available in [`CITATION.cff`](CITATION.cff) (GitHub's "Cite this repository" button).
+
 ```bibtex
 @article{khojasteh2024practical,
   title={Practical Object and Flow Structure Segmentation using Artificial Intelligence},
   author={Khojasteh, Ali Rahimi and van de Water, Willem and Westerweel, Jerry},
-  note={Submitted to Experiments in Fluids},
-  year={2024}
+  journal={Experiments in Fluids},
+  volume={65},
+  pages={119},
+  year={2024},
+  doi={10.1007/s00348-024-03852-7}
 }
 
 
