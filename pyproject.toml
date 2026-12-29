@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 license = "Apache-2.0"
 license-files = ["LICENSE", "NOTICE*"]
 authors = [
-    { name = "Ali Rahimi Khojasteh" },
+    { name = "Ali R Khojasteh" },
     { name = "Willem van de Water" },
     { name = "Jerry Westerweel" },
 ]

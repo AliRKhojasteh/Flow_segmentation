@@ -1,5 +1,5 @@
 Flow_segmentation (Segment Anything in Flow Experiments)
-Authors of the paper: Ali Rahimi Khojasteh, Willem van de Water, Jerry Westerweel
+Authors of the paper: Ali R Khojasteh, Willem van de Water, Jerry Westerweel
 
 The author's own code is under the Apache License 2.0 (file LICENSE, and the
 same text in dynamic_SAM2/LICENSE). Third party code keeps its own licence and

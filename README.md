@@ -4,7 +4,7 @@
 
 ### [Practical object and flow structure segmentation using artificial intelligence](https://doi.org/10.1007/s00348-024-03852-7)
 
-Ali Rahimi Khojasteh, Willem van de Water, Jerry Westerweel<br>
+Ali R Khojasteh, Willem van de Water, Jerry Westerweel<br>
 *Experiments in Fluids* 65, 119 (2024)
 
 [![Paper](https://img.shields.io/badge/Paper-10.1007%2Fs00348--024--03852--7-blue)](https://doi.org/10.1007/s00348-024-03852-7)
@@ -19,7 +19,7 @@ Segment objects and flow structures in PIV and PTV images with AI. Code, Colab n
 
 <img src="dynamic_SAM2/preview.gif" width="100%" alt="Moving blade in a PIV recording with its mask">
 
-*Moving blade in a PIV recording, 7 frames. SAM 2.1 mask from 3 clicks on the first frame, with a zoom on the blade and a refinement of each frame.*
+*Moving blade in a PIV recording, 7 frames. Flow_segmentation mask from 3 clicks on the first frame, with a zoom on the blade and a refinement of each frame.*
 
 The Colab notebook and the `flowseg` command can give a thicker mask, because the zoom and refinement are not in them yet.
 
@@ -138,7 +138,7 @@ If you use this work, please cite the paper below. Citation metadata is also ava
 ```bibtex
 @article{khojasteh2024practical,
   title={Practical object and flow structure segmentation using artificial intelligence},
-  author={Khojasteh, Ali Rahimi and van de Water, Willem and Westerweel, Jerry},
+  author={Khojasteh, Ali R. and van de Water, Willem and Westerweel, Jerry},
   journal={Experiments in Fluids},
   volume={65},
   number={8},

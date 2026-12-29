@@ -10,7 +10,7 @@ TEXT = (
 
 BIBTEX = """@article{khojasteh2024practical,
   title={Practical object and flow structure segmentation using artificial intelligence},
-  author={Khojasteh, Ali Rahimi and van de Water, Willem and Westerweel, Jerry},
+  author={Khojasteh, Ali R. and van de Water, Willem and Westerweel, Jerry},
   journal={Experiments in Fluids},
   volume={65},
   number={8},
