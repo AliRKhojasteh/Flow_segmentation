@@ -1,0 +1,19 @@
+# Third party code used by the older notebooks. The notebooks clone it by themselves.
+# "update = none" keeps `pip install git+https://...` from downloading it.
+# To get the exact pinned versions: git submodule update --init --checkout
+[submodule "Scripts/libs/GroundingDINO"]
+	path = Scripts/libs/GroundingDINO
+	url = https://github.com/IDEA-Research/GroundingDINO.git
+	update = none
+[submodule "Scripts/libs/lightning-sam"]
+	path = Scripts/libs/lightning-sam
+	url = https://github.com/luca-medeiros/lightning-sam.git
+	update = none
+[submodule "Scripts/libs/segment-anything"]
+	path = Scripts/libs/segment-anything
+	url = https://github.com/facebookresearch/segment-anything.git
+	update = none
+[submodule "Scripts/libs/supervision"]
+	path = Scripts/libs/supervision
+	url = https://github.com/roboflow/supervision.git
+	update = none

@@ -1,0 +1,65 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "flow-segmentation"
+version = "0.1.0"
+description = "Masks of objects and flow structures in PIV, PTV and other flow images with SAM 2.1"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE*"]
+authors = [
+    { name = "Ali Rahimi Khojasteh" },
+    { name = "Willem van de Water" },
+    { name = "Jerry Westerweel" },
+]
+keywords = [
+    "PIV", "PTV", "particle image velocimetry", "fluid mechanics", "segmentation",
+    "masking", "SAM 2.1", "Segment Anything", "PIVlab", "OpenPIV", "DaVis",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pillow>=10.0",
+    "scipy>=1.10",
+    "torch>=2.4",
+    "torchvision>=0.19",
+    "transformers>=4.57,!=5.0.*",  # 5.0 cannot run the SAM 2 video model
+]
+
+[project.optional-dependencies]
+davis = ["lvpyio>=1.5"]
+dev = ["pytest>=7", "build"]
+
+[project.scripts]
+flowseg = "flow_segmentation.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/AliRKhojasteh/Flow_segmentation"
+Issues = "https://github.com/AliRKhojasteh/Flow_segmentation/issues"
+Paper = "https://doi.org/10.1007/s00348-024-03852-7"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/flow_segmentation"]
+
+[tool.hatch.build.targets.sdist]
+only-include = [
+    "src", "tests", "docs", "skills", "README.md", "AGENTS.md", "CHANGELOG.md", "llms.txt",
+    "LICENSE", "NOTICE", "CITATION.cff", "Demo/LICENSE.md",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+include = ["src/**/*.py", "tests/**/*.py"]

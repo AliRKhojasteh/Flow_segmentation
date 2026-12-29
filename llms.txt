@@ -1,0 +1,15 @@
+# Flow_segmentation
+
+> Masks of objects and flow structures in PIV, PTV and other fluid experiment images with SAM 2.1. Command `flowseg`, Python package `flow_segmentation`.
+
+Not on PyPI yet. Install with `pip install git+https://github.com/AliRKhojasteh/Flow_segmentation.git`.
+
+Paper: Khojasteh, van de Water, Westerweel, Experiments in Fluids 65, 119 (2024), https://doi.org/10.1007/s00348-024-03852-7
+
+## Docs
+
+- [README](README.md): overview
+- [AGENTS.md](AGENTS.md): commands, JSON output, exit codes, conventions
+- [Agent skill](skills/flow-segmentation/SKILL.md): step by step workflow
+- [Use with AI assistants](docs/ai_agents.md): install the skill, example prompts
+- [PIV tools](docs/piv_tools.md): masks for PIV software

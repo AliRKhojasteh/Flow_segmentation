@@ -120,9 +120,24 @@ then `python download_checkpoints.py --size tiny`.
 
 ---
 
+## Licence
+
+The author's code is under the Apache License 2.0 ([LICENSE](LICENSE)). Third
+party code (SAM 2, Hydra, OmegaConf, cc_torch) keeps its own licence, listed in
+[NOTICE](../NOTICE). The images in `videos` and `pkl` are not covered by the
+Apache-2.0 licence. The blade frames are open under CC BY 4.0, see
+[Demo/LICENSE.md](../Demo/LICENSE.md).
+
+---
+
 ## Citation
 
-If you use this code in academic work, please cite the
-[Flow_segmentation](https://github.com/AliRKhojasteh/Flow_segmentation) repository
-and the underlying Segment Anything 2 paper
+If you use this code in academic work, please cite the paper first:
+Khojasteh, A. R., van de Water, W. and Westerweel, J. (2024).
+[Practical object and flow structure segmentation using artificial intelligence](https://doi.org/10.1007/s00348-024-03852-7).
+*Experiments in Fluids* 65, 119.
+The BibTeX entry is in the [main README](../README.md#how-to-cite).
+
+Then please cite the underlying Segment Anything 2 paper:
+Ravi, N. et al. (2024). SAM 2: Segment Anything in Images and Videos. arXiv:2408.00714
 ([facebookresearch/sam2](https://github.com/facebookresearch/sam2), Apache 2.0).

@@ -12,11 +12,11 @@ on_colab = 'COLAB_GPU' in os.environ
 current_dir = os.getcwd()
 parent_dir = os.path.dirname(current_dir)
 
-image_dir =  os.path.join(parent_dir, 'Demo\Train_data')
-out_dir = os.path.join(parent_dir, 'Checkpoints_models\out')
-checkpoint = os.path.join(parent_dir, 'Checkpoints_models\sam_vit_h_4b8939.pth')
-annotation_val = os.path.join(parent_dir, 'Demo\Train_data\annotations_val.json')
-annotation_train =  os.path.join(parent_dir, 'Demo\Train_data\annotations_train.json')
+image_dir =  os.path.join(parent_dir, 'Demo', 'Train_data')
+out_dir = os.path.join(parent_dir, 'Checkpoints_models', 'out')
+checkpoint = os.path.join(parent_dir, 'Checkpoints_models', 'sam_vit_h_4b8939.pth')
+annotation_val = os.path.join(parent_dir, 'Demo', 'Train_data', 'annotations_val.json')
+annotation_train =  os.path.join(parent_dir, 'Demo', 'Train_data', 'annotations_train.json')
 
     
 config = {
